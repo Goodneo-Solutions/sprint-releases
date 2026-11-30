@@ -1,0 +1,110 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "ca.superroute",
+    "module": "sprint",
+    "version": "0.1.7",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.14.3"
+    }
+  },
+  "variants": [
+    {
+      "name": "releaseVariantReleaseApiPublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "ca.superroute",
+          "module": "sprint-core",
+          "version": {
+            "requires": "0.1.7"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.2.20"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "sprint-0.1.7.aar",
+          "url": "sprint-0.1.7.aar",
+          "size": 259449,
+          "sha512": "e5ff08f14ef3e9d011b561015f24cc0aef8841575a5323cd36ebaa2e5e579a41f8f6f14fab4c84373c88a4bcc5b86cf5782e985815e4240fcd72133ff0829e40",
+          "sha256": "bf27c6ef83a946616b1bac116b89c124819a017998350687f7d431a16ce21b20",
+          "sha1": "eabb2e0b67eea7c4bb399186acbe56099d8257d5",
+          "md5": "f09965931fedb3b93f0e9db87724e3bb"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseRuntimePublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "ca.superroute",
+          "module": "sprint-core",
+          "version": {
+            "requires": "0.1.7"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.2.20"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "sprint-0.1.7.aar",
+          "url": "sprint-0.1.7.aar",
+          "size": 259449,
+          "sha512": "e5ff08f14ef3e9d011b561015f24cc0aef8841575a5323cd36ebaa2e5e579a41f8f6f14fab4c84373c88a4bcc5b86cf5782e985815e4240fcd72133ff0829e40",
+          "sha256": "bf27c6ef83a946616b1bac116b89c124819a017998350687f7d431a16ce21b20",
+          "sha1": "eabb2e0b67eea7c4bb399186acbe56099d8257d5",
+          "md5": "f09965931fedb3b93f0e9db87724e3bb"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseSourcePublication",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "sprint-0.1.7-sources.jar",
+          "url": "sprint-0.1.7-sources.jar",
+          "size": 43020,
+          "sha512": "e9f34c1f3ada9ac6832634bedd5a2b2cc9dd9006f441c1c0407431bbd34f80c93e82ebc98772509d1378a07800edea92a63e1a7bbdc5a8a7d58c7da9555aab3b",
+          "sha256": "812370dc9ae4aa55f0cbb29c4414d11001e616dc746b94e80e42087586e4545e",
+          "sha1": "1244e938f742634dbfcacd62971341a984ad758b",
+          "md5": "88d303b33e0ee3e88c3329f2936d469b"
+        }
+      ]
+    }
+  ]
+}

@@ -1,3 +1,10 @@
+# 0.1.7
+
+## Printing
+
+### Every package except the browser
+- **Print node linked to its device**: a print node can send the SuperEdge device id of the machine it runs on, so the server links it to the smart locker, kiosk or smart drop it prints for. Off unless the app turns it on.
+
 # 0.1.6
 
 ## Fixes

@@ -106,17 +106,21 @@ public final class PrintNode: @unchecked Sendable {
     /// - Parameters:
     ///   - commandsEvery: how often remote commands are polled (default 30 s; MQTT push makes it a fallback).
     ///   - commandTimeout: how long the node waits for `onCommand` (default 30 s; then it answers itself).
+    ///   - reportEdgeDevice: sends this machine's SuperEdge device id in the heartbeat (links the node to its
+    ///     smart locker, kiosk or smart drop).
     ///   - onCommand: answers remote commands before the node does (`connectivity_test`,
     ///     `restart_agent`, or an override of a built-in one); return nil to let the node answer.
     public init(registry: PrinterRegistry, state: NodeState? = nil, device: DeviceInfo? = nil,
                 agentVersion: String? = nil, reportSystemQueues: Bool = true,
                 commandsEvery: TimeInterval? = nil, commandTimeout: TimeInterval? = nil,
+                reportEdgeDevice: Bool = false,
                 onCommand: NodeCommandHandler? = nil) throws {
         struct Config: Encodable {
             var state: NodeState?
             var device: DeviceInfo?
             var agent_version: String?
             var report_system_queues: Bool
+            var report_edge_device: Bool
             var command_hook: Bool
             var command_timeout_ms: Int?
             var commands_every_ms: Int?
@@ -127,7 +131,8 @@ public final class PrintNode: @unchecked Sendable {
         self.registry = registry
         let ms: (TimeInterval?) -> Int? = { $0.map { Int(($0 * 1000).rounded()) } }
         let config = try Bridge.json(Config(state: state, device: device, agent_version: agentVersion,
-                                            report_system_queues: reportSystemQueues, command_hook: onCommand != nil,
+                                            report_system_queues: reportSystemQueues, report_edge_device: reportEdgeDevice,
+                                            command_hook: onCommand != nil,
                                             command_timeout_ms: ms(commandTimeout), commands_every_ms: ms(commandsEvery)))
         var err: UnsafeMutablePointer<CChar>?
         let h = sprint_node_new(config, registry.handle, eventCallback,
