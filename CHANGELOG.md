@@ -1,3 +1,12 @@
+# 0.1.8
+
+## Security
+
+### Every package except the browser
+- **Post-quantum proof between LAN peers**: two devices that print to each other over the local network now also prove their identity with a post-quantum signature (ML-DSA-65) beside the existing one, when both run this version. The proof is tied to the one connection it was made on. Nothing is set up: the key comes from the identity the device already has.
+- **Peer key remembered**: a host remembers a trusted peer's post-quantum key beside its fingerprint and refuses a different one. Requiring the key from a peer that had one is an option, off by default.
+- **Older devices keep working**: a device on an earlier version connects and prints exactly as before.
+
 # 0.1.7
 
 ## Printing

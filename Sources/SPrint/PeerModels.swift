@@ -47,16 +47,20 @@ public struct TrustedPeer: Codable, Sendable, Equatable {
     public var name: String?
     /// RFC 3339.
     public var addedAt: String?
+    /// The peer's ML-DSA-65 pin (peer-direct 1.2.0), kept beside the fingerprint.
+    public var mldsaFingerprint: String?
 
-    public init(fingerprint: String, name: String? = nil, addedAt: String? = nil) {
+    public init(fingerprint: String, name: String? = nil, addedAt: String? = nil, mldsaFingerprint: String? = nil) {
         self.fingerprint = fingerprint
         self.name = name
         self.addedAt = addedAt
+        self.mldsaFingerprint = mldsaFingerprint
     }
 
     enum CodingKeys: String, CodingKey {
         case fingerprint, name
         case addedAt = "added_at"
+        case mldsaFingerprint = "mldsa_fingerprint"
     }
 }
 

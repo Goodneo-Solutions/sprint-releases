@@ -170,7 +170,7 @@ SPRINT_API char*     sprint_node_set_printer_fields(long long node, const char* 
 SPRINT_API char*     sprint_node_printing(long long node);
 SPRINT_API void      sprint_node_free(long long node);
 
-/* LAN peer printing (docs/LAN-PEER-DESIGN.md; peer-direct protocol 1.1.0, the
+/* LAN peer printing (docs/LAN-PEER-DESIGN.md; peer-direct protocol 1.2.0, the
    SuperPrinter apps' own). Off by default: a host shares nothing until started,
    with the printers it names shared one by one, in approval mode unless set. */
 
