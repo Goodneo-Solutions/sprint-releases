@@ -1,5 +1,5 @@
 // swift-tools-version: 6.0
-// sPrint 0.1.8 — written by sPrint's release workflow.
+// sPrint 0.1.9 — written by sPrint's release workflow.
 import PackageDescription
 
 let package = Package(
@@ -11,8 +11,8 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "CSPrint",
-            url: "https://github.com/Goodneo-Solutions/sprint-releases/releases/download/0.1.8/CSPrint.xcframework.zip",
-            checksum: "b006d4570e4d973b9174d427bb554eb7a1bdcda742462e1e06c2e12468983f9f"
+            url: "https://github.com/Goodneo-Solutions/sprint-releases/releases/download/0.1.9/CSPrint.xcframework.zip",
+            checksum: "717e349fe6ca00af3ce7bf9d856dd5b64af9f4428c715abfd8b5bded5d013621"
         ),
         .target(name: "SPrint", dependencies: ["CSPrint"], path: "Sources/SPrint"),
     ],

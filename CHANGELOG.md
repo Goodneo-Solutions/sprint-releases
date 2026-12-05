@@ -1,3 +1,16 @@
+# 0.1.9
+
+## Platforms
+
+### Flutter
+- **Builds for the web**: an app that also builds for the web now compiles with sprint_flutter. In a browser, printing, discovery and the print node are refused with a clear error instead of the app failing to compile; label and printer models keep working, and the app can ask whether printing is available.
+- **Flutter 3.50.2**: built and tested on Flutter 3.50.2 (Dart 3.14.2), which the package now requires.
+
+## Security
+
+### Flutter
+- **Post-quantum key exchange**: the package's Dart network connections offer post-quantum key exchange (X25519MLKEM768), which Dart 3.14 turns on by default.
+
 # 0.1.8
 
 ## Security
